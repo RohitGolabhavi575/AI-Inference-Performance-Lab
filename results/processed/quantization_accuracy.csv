@@ -1,0 +1,3 @@
+precision,top1_accuracy_percent,top5_accuracy_percent
+FP32,64.5,86.5
+INT8,59.0,81.5

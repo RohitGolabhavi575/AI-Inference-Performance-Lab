@@ -1,0 +1,33 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+
+# Dataset
+data/
+!data/README.md
+
+# Generated ONNX models
+models/*.onnx
+models/optimized/
+!models/README.md
+
+# Profiling traces
+results/profiling/
+*.prof
+
+# Preserve benchmark measurements
+# Preserve processed results and plots
+# Preserve raw CSV history
+
+# Temporary and backup files
+*.save
+*.bak
+*~
+

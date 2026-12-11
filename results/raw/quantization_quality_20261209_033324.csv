@@ -1,0 +1,2 @@
+evaluation_images,top1_agreement_percent,top5_overlap_percent,mean_max_absolute_error,mean_absolute_error
+200,81.0,99.5,1.3339476001262665,0.22294873967766762
